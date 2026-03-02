@@ -1,0 +1,22 @@
+h1{
+    text-align: center;
+    font-weight: 400;
+    text-decoration: underline;
+    color: lightblue;
+    background-color: rgb(95, 207, 247);
+}
+
+p{
+    background-color:burlywood;
+    line-height: 2;
+}
+
+h2{
+    background:white;
+    letter-spacing: 15px;
+}
+
+button{
+    color: #b61d46;
+}
+
